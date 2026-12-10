@@ -3,7 +3,8 @@
 //
 // The line: the classic roof-jumping warning, but with the two details only
 // this mom adds — text her first, and take a jacket, because you catch cold
-// just looking at a fan.
+// just looking at a fan. The joke lands because the warning never actually
+// forbids the jump; it just schedules it around her two standing rules.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
